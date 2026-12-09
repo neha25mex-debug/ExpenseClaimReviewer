@@ -1,0 +1,9 @@
+# secrets
+.env
+# runtime data (created on first run; results/ and evidence/ ARE committed)
+inbox/
+outbox/
+state/
+__pycache__/
+*.pyc
+.venv/
